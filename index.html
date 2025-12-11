@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Tasbiix Counter</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+ 
+    .all {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      /* box-sizing: border-box; */
+      background: #f3f4f6;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    
+    .imoji {
+      font-size: clamp(2.5rem, 8vw, 3.5rem);
+      margin-bottom: 0.5rem;
+    }
+
+    #counter {
+      font-size: clamp(3rem, 10vw, 4.5rem);
+      font-weight: bold;
+      margin-bottom: 1rem;
+    }
+
+   
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      justify-content: center;
+      width: 100%;
+      max-width: 420px;
+    }
+
+    .btn {
+      flex: 1 1 120px;           
+      padding: 0.75rem 1.25rem;
+      border-radius: 9999px;
+      border: none;
+      font-size: 1rem;
+      font-weight: 600;
+      /* cursor: pointer; */
+      transition: transform 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn-primary {
+      background: #2563eb;
+      color: white;
+    }
+
+    .btn-secondary {
+      background:teal;
+      color: white;
+    }
+
+    .btn-danger {
+      background: #ef4444;
+      color: white;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+    }
+
+    .btn:active {
+      transform: translateY(0);
+      box-shadow: none;
+      opacity: 0.9;
+    }
+
+  
+    @media (min-width: 768px) {
+      .all {
+        max-width: 480px;
+        margin: 0 auto;
+        border-radius: 1.5rem;
+        background: white;
+        box-shadow: 0 20px 45px rgba(15,23,42,0.18);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="all">
+   
+    <h1 id="imoj_10" class="imoji text-3xl animate-bounce" style="display: none;">😒</h1>
+    <h1 id="imoj_20" class="imoji text-3xl animate-bounce" style="display: none;">🤣</h1>
+    <h1 id="imoj_30" class="imoji text-3xl animate-bounce" style="display: none;">👌</h1>
+    <h1 id="imoj_40" class="imoji text-3xl animate-bounce" style="display: none;">🙌</h1>
+    <h1 id="imoj_50" class="imoji text-3xl animate-bounce" style="display: none;">👍</h1>
+    <h1 id="imoj_100" class="imoji text-3xl animate-bounce" style="display: none;">🤷‍♂️</h1>
+
+ 
+    <h1 id="counter">0</h1>
+
+ 
+    <div class="buttons">
+      <button id="btnIncr" class="btn btn-primary">Increment</button>
+      <button id="btnDecr" class="btn btn-secondary">Decrement</button>
+      <button id="btnReset" class="btn btn-danger">Reset</button>
+    </div>
+  </div>
+
+  <script src="tasbiix.js"></script>
+</body>
+</html>
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* body{
+            background-color: brown;
+            box-shadow: 2px 2px 5px ;
+        } */
+    .all{
+        /* width: 100%;
+        height: 300px; */
+        margin-left: 30%;
+        margin-top: 200px;
+        gap: 35px;
+      
+    }
+        h1{
+        font-size:  9em;
+         margin-left: 24%;
+         /* color:brown; */
+          
+        }
+        button{
+            /* background-color: purple; */
+            /* padding: 4px 20px; */
+            color: white;
+            border-radius: 10px;
+            border: none;
+            font-size: 3em;
+         
+           
+      
+        }
+        #btnIncr{
+            padding: 5px 20px;
+            background-color: palegreen;
+            border-radius: 10px;
+        }
+        #btnDecr{
+            padding: 5px 20px;
+            background-color: tomato;
+            border-radius: 10px;
+        }
+        #btnReset{
+            padding: 5px 20px;
+            background-color:purple;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="all">
+ 
+    <h1 id="imoj_10" class=" text-3xl animate-bounce" style="display: none;">😍</h1>
+    <h1 id="imoj_20" class=" text-3xl animate-bounce" style="display: none;">🤣</h1>
+    <h1 id="imoj_30" class=" text-3xl animate-bounce" style="display: none;">👌</h1>
+    <h1 id="imoj_40" class=" text-3xl animate-bounce" style="display: none;">🙌</h1>
+    <h1 id="imoj_50" class=" text-3xl animate-bounce" style="display: none;">👍</h1>
+    <h1 id="imoj_100" class=" text-3xl animate-bounce" style="display: none;">🤷‍♂️</h1>
+    <h1 id="counter">0</h1>
+    <button id="btnIncr">increment</button>
+    <button id="btnReset">Reset</button>
+    <button id="btnDecr">descrement</button>
+    </div>
+    <script src="tasbiix.js"></script>
+</body>
+</html> -->
